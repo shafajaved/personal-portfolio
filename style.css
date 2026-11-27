@@ -1,5 +1,5 @@
 
-/* General Styling */
+
 * {
     margin: 0;
     padding: 0;
@@ -14,7 +14,7 @@ body {
     transition: 0.3s;
 }
 
-/* Navigation */
+
 header {
     background: #111827;
     padding: 18px 8%;
@@ -62,7 +62,7 @@ header {
     display: none;
 }
 
-/* Home */
+
 .home {
     min-height: 85vh;
     display: flex;
@@ -120,7 +120,7 @@ header {
     font-weight: bold;
 }
 
-/* Common Sections */
+
 .section {
     padding: 70px 10%;
     text-align: center;
@@ -139,7 +139,7 @@ header {
     font-size: 18px;
 }
 
-/* Skills */
+
 .skills-container {
     display: flex;
     flex-wrap: wrap;
@@ -155,7 +155,7 @@ header {
     font-weight: bold;
 }
 
-/* Projects */
+
 .projects-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -183,7 +183,7 @@ header {
     line-height: 1.6;
 }
 
-/* Contact */
+
 form {
     max-width: 550px;
     margin: auto;
@@ -204,7 +204,7 @@ textarea {
     resize: vertical;
 }
 
-/* Footer */
+
 footer {
     background: #111827;
     color: white;
@@ -212,7 +212,7 @@ footer {
     text-align: center;
 }
 
-/* Dark Mode */
+
 body.dark {
     background: #0f172a;
     color: white;
@@ -231,7 +231,7 @@ body.dark textarea {
     border-color: #475569;
 }
 
-/* Responsive Design */
+
 @media (max-width: 768px) {
 
     .menu-btn {
